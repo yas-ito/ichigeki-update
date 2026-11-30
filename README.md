@@ -7,7 +7,7 @@ Premiere Pro 用プラグイン「一撃極」のパネルが、**最新版が�
 - 単体版「音量調整」（yas-tools｜音量調整）のパネルが読むファイル: [`volume.json`](volume.json)（配布ページ https://yas-tools.booth.pm/items/8920310 ・形は version.json と同じ）
 - 「PinTop」（ウィンドウを振って最前面に固定するアプリ）が読むファイル: [`pintop.json`](pintop.json)（Mac 版 https://yas-tools.booth.pm/items/8896405 ・Windows 版 https://yas-tools.booth.pm/items/8901258 ・形は version.json と同じ。Mac 版は 1.0.2 から読む／Windows 版はまだ読まない）
 - 「チェックマン」（yas-tools｜チェックマン・無料版）のパネルが読むファイル: [`checkman.json`](checkman.json)（配布ページ https://yas-tools.booth.pm/items/8978840 ・形は version.json と同じ）
-- 「Mr.Voice」（キーを押して話すと日本語が入る音声入力アプリ）が読むファイル: [`mrvoice.json`](mrvoice.json)（配布ページ https://yas-tools.booth.pm/items/9221723 ・Windows 版と Mac 版で1つの商品・形は version.json と同じ。2.0.1 から読む＝2.0.0 は読まない）
+- 「Mr.Voice」（キーを押して話すと日本語が入る音声入力アプリ）が読むファイル: [`mrvoice.json`](mrvoice.json)（配布ページ https://yas-tools.booth.pm/items/9221723 ・Windows 版と Mac 版で1つの商品・形は version.json と同じ。2.0.2 から読む＝2.0.0・2.0.1 は読まない）
 - 「構成一撃」（Premiere の拡張機能と Claude のプラグイン）が読むファイル: [`kousei.json`](kousei.json)（配布ページ https://yas-tools.booth.pm/items/9063806 ・形は version.json と同じ。パネルと、Claude が作業を始めるとき（`rules.mjs show`）の両方が読む）
 
 ## version.json の見かた
