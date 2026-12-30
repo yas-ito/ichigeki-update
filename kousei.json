@@ -6,9 +6,9 @@
     "notes": "ChatGPT の Codex（OpenAI）でも使えるようになりました（Claude Code の方はそのままお使いいただけます）。台本なしの動画の文字起こしを Codex で整えるには、一撃極 1.5.20 以降が要ります。絵の一覧で日本語の札が化ける所も直しました"
   },
   "win": {
-    "latest": "1.0.94",
+    "latest": "1.0.95",
     "url": "https://yas-tools.booth.pm/items/9063806",
-    "notes": "ChatGPT の Codex（OpenAI）でも使えるようになりました（Claude Code の方はそのままお使いいただけます）。台本なしの動画の文字起こしを Codex で整えるには、一撃極 1.5.20 以降が要ります。絵の一覧で日本語の札が化ける所と、抑揚の確かめの部品が入れる途中で切れると入れ直しても直らないことがあった所も直しました"
+    "notes": "キャラの絵を Nano Banana 3 で描くようになりました（API キーで作るとき）。値段の目安と使い方は同じです"
   },
   "url": "https://yas-tools.booth.pm/items/9063806",
   "notes": "",
