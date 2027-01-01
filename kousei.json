@@ -13,8 +13,8 @@
   "url": "https://yas-tools.booth.pm/items/9063806",
   "notes": "",
   "fcp": {
-    "latest": "1.0.95",
+    "latest": "1.0.97",
     "url": "https://yas-tools.booth.pm/items/9204128",
-    "notes": "キャラの絵を Nano Banana 3 で描くようになりました（API キーで作るとき）。値段の目安と使い方は同じです"
+    "notes": "番号だけ Premiere 版とそろえました。Final Cut 版の動きは 1.0.95 と同じなので、急いで入れ替えなくて大丈夫です"
   }
 }
